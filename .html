@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TripTales - Travel Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+
+    <section id="loginPage" class="login-box">
+
+        <h1>🌍 TripTales</h1>
+        <p>Explore the world, share your memories!</p>
+
+        <form id="loginForm">
+
+            <input type="text" id="userName"
+                placeholder="Enter your name" required>
+
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <input type="password" id="password"
+                placeholder="Enter your password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p class="small-text">
+            Welcome to your travel community!
+        </p>
+
+    </section>
+
+
+    <!-- MAIN BLOG PAGE -->
+
+    <div id="blogPage" style="display:none;">
+
+        <header>
+
+            <h1>🌍 TripTales</h1>
+            <p>Every journey has a beautiful story!</p>
+
+            <div class="navigation">
+                <span id="welcomeUser"></span>
+                <button onclick="logout()">Logout</button>
+            </div>
+
+        </header>
+
+
+        <main>
+
+            <!-- CREATE POST -->
+
+            <section class="post-box">
+
+                <h2>Share Your Travel Story ✈️</h2>
+
+                <form id="storyForm">
+
+                    <input type="text" id="title"
+                        placeholder="Enter story title" required>
+
+                    <input type="text" id="location"
+                        placeholder="Enter travel location" required>
+
+                    <textarea id="story"
+                        placeholder="Write about your journey..."
+                        required></textarea>
+
+                    <label for="photos">
+                        📷 Add Your Travel Photos
+                    </label>
+
+                    <input type="file" id="photos"
+                        accept="image/*" multiple>
+
+                    <div id="preview"></div>
+
+                    <button type="submit">Publish Story</button>
+
+                </form>
+
+            </section>
+
+
+            <!-- DISPLAY POSTS -->
+
+            <section class="stories">
+
+                <h2>🌎 Explore Travel Stories</h2>
+
+                <div id="storyList"></div>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+            <p>© 2026 TripTales | Share Your Happiness</p>
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

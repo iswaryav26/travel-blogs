@@ -1,0 +1,195 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef7f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Login Page */
+
+.login-box {
+    width: 350px;
+    background-color: white;
+    margin: 80px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #bbbbbb;
+}
+
+.login-box h1 {
+    color: #168b83;
+    font-size: 32px;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+.small-text {
+    color: gray;
+    font-size: 13px;
+}
+
+
+/* Header */
+
+header {
+    background-color: #168b83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* Main Content */
+
+main {
+    width: 85%;
+    margin: 25px auto;
+}
+
+.post-box, .stories {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+h2 {
+    color: #168b83;
+}
+
+input, textarea {
+    display: block;
+    width: 95%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #168b83;
+    font-weight: bold;
+}
+
+
+/* Buttons */
+
+button {
+    background-color: #168b83;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px 3px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #10645f;
+}
+
+
+/* Photo Preview */
+
+#preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#preview img {
+    width: 100px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* Travel Stories */
+
+article {
+    background-color: #e7f5f2;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #168b83;
+}
+
+article h3 {
+    color: #168b83;
+}
+
+article img {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.post-actions {
+    margin-top: 12px;
+}
+
+.post-actions button {
+    font-size: 14px;
+}
+
+footer {
+    background-color: #168b83;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Mobile Friendly Design */
+
+@media (max-width: 600px) {
+
+    .login-box {
+        width: 80%;
+        margin: 40px auto;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    article img {
+        width: 100%;
+        height: auto;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+}
